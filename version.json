@@ -1,5 +1,1 @@
-{
-  "version": "1.0.0",
-  "critical": false,
-  "changelog": ["Første udgivelse"]
-}
+{"version":"1.0.0","changelog":["Foerste udgave: boring af haeveautomater med skillcheck og overophedning","Reb-metode: riv automaten ud med et koeretoej og bryd den op med et brækjern","Faerbepakker (dyed_cash), politialarm, cooldowns og bevis-hook"]}
